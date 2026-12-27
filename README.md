@@ -9,7 +9,7 @@ I study computer science at Newcastle University and I'm spending this year at t
 - [terminus](https://github.com/rcnsh/terminus): when to leave for the next NUS shuttle, worked out from your timetable. Android widget, Mac menu bar app and web, all served by one Cloudflare Worker. [terminus.run](https://terminus.run)
 - [nusmodfinder](https://github.com/rcnsh/nusmodfinder): search every NUS course in plain English or by code, with exchange-student availability and a shortlist planner. Hybrid keyword and semantic search on one Cloudflare Worker. [nusmodfinder.rcn.sh](https://nusmodfinder.rcn.sh)
 - [mirage](https://github.com/rcnsh/mirage): an AI safety research tool that plants false pages in a recorded copy of the web and measures whether they change what a model will do. A desktop app and CLI in Rust. [mirag.ing](https://mirag.ing)
-- [website](https://github.com/rcnsh/website): [rcn.sh](https://rcn.sh). Writing, music, files and a guestbook, on Astro and Workers.
+- [website](https://github.com/rcnsh/website): writing, music, files and a guestbook, on Astro and Workers. [rcn.sh](https://rcn.sh)
 
 **writing**
 
